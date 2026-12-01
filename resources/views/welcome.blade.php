@@ -1,7 +1,7 @@
 
 @extends('layouts.app')
 
-@section('title', 'Home')
+@section('title', 'Dashboard')
 
 @section('content')
     <h1>Point of Sale System</h1>
